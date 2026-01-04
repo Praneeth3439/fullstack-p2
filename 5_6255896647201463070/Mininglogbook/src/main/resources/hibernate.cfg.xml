@@ -1,0 +1,48 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Database Connection -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/mininglogbook
+        </property>
+
+        <property name="hibernate.connection.username">
+            root
+        </property>
+
+        <property name="hibernate.connection.password">
+            klu@12362028
+        </property>
+
+        <!-- Hibernate Settings -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQL8Dialect
+        </property>
+
+        <property name="hibernate.hbm2ddl.auto">
+            update
+        </property>
+
+        <property name="hibernate.show_sql">
+            true
+        </property>
+
+        <!-- Entity Mappings -->
+        <mapping class="com.klu.entity.MineSite"/>
+        <mapping class="com.klu.entity.Equipment"/>
+        <mapping class="com.klu.entity.Worker"/>
+        <mapping class="com.klu.entity.ShiftLog"/>
+        <mapping class="com.klu.entity.ProductionLog"/>
+        <mapping class="com.klu.entity.SafetyIncident"/>
+        <mapping class="com.klu.entity.EquipmentUsage"/>
+
+    </session-factory>
+</hibernate-configuration>
